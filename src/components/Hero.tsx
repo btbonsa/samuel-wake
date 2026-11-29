@@ -1,6 +1,6 @@
 import { motion, MotionConfig } from "motion/react";
 import { Download, Sparkles } from "lucide-react";
-import resumePdf from "../assets/Bonsa resume.pdf";
+import resumePdf from "../assets/sameul wake.pdf";
 import { ProfilePhoto } from "./ProfilePhoto/page";
 import { FORMATS, socials as SOCIALS } from "../data/site";
 
@@ -142,7 +142,7 @@ export function Hero() {
               </a>
               <a
                 href={resumePdf}
-                download="Samuel Wake CV.pdf"
+                download="Samuel Wake.pdf"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-background/60 px-6 py-3 text-sm font-semibold text-foreground/85 backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-[#f25b3e]/60 hover:text-foreground"
               >
                 <Download className="h-4 w-4" aria-hidden />
